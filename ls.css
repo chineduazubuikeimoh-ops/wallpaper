@@ -1,0 +1,52 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body, html { height: 100%; font-family: Segoe UI, sans-serif; }
+
+
+
+.bg {
+position: fixed;
+inset: 0;
+background:url('https://thumbs.dreamstime.com/b/forest-path-v3-13197528.jpg');
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+filter: brightness(0.8);
+z-index: -1;
+}
+
+
+.center-box {
+position: absolute;
+top: 25%;
+left: 50%;
+transform: translateX(-50%);
+text-align: center;
+color: green;
+}
+.time { font-size: 70px; font-weight: 600; }
+.date { font-size: 22px; opacity: 0.9; }
+
+
+
+.widgets {
+position: absolute;
+bottom: 40px;
+left: 50%;
+transform: translateX(-50%);
+display: flex;
+gap: 16px;
+}
+
+
+.card {
+width: 240px;
+padding: 16px;
+background: rgba(0, 0, 0, 0.45);
+border-radius: 12px;
+color: white;
+backdrop-filter: blur(6px);
+}
+
+
+.card-title { font-size: 15px; opacity: 0.9; }
+.card-body { margin-top: 6px; font-size: 22px; font-weight: 600; }
